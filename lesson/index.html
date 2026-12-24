@@ -948,7 +948,7 @@ body{background:linear-gradient(rgba(234,234,229,.5),rgba(234,234,229,.5)),var(-
       <div class="win before"><div class="chrome"><i></i><i></i><i></i><span class="url">как читал я в первую неделю</span></div>
         <div class="win-b" id="baB"><b class="ba-w">Brötchen</b><s class="ba-r">«бротчен»</s><p class="ba-why" style="color:#9a9a9a">По-русски. Буква за буквой. Мимо.</p></div></div>
       <div class="win after"><div class="chrome"><i></i><i></i><i></i><span class="url">как читают немцы</span></div>
-        <div class="win-b" id="baA"><b class="ba-w">Brötchen</b><div class="ba-line"><span class="ba-ok">«брё:тхьен»</span><button class="say" type="button" data-say="Brötchen" aria-label="Послушать"><svg class="ic"><use href="#i-volume-2"/></svg></button></div><p class="ba-why">ö это «э» губами «о». ch после ö мягкая.</p></div></div>
+        <div class="win-b" id="baA"><b class="ba-w">Brötchen</b><div class="ba-line"><span class="ba-ok">«брё:тхьен»</span><button class="say" type="button" data-say="Brötchen" aria-label="Послушать"><svg class="ic"><use href="#i-volume-2"/></svg></button></div><p class="ba-why">ö это «э» губами «о». ch в -chen мягкая.</p></div></div>
     </div>
     <div class="ba-nav"><button class="nb" type="button" id="baPrev" aria-label="Назад"><svg class="ic"><use href="#i-chevron-left"/></svg></button><div class="ba-dots" id="baDots"></div><button class="nb" type="button" id="baNext" aria-label="Дальше"><svg class="ic"><use href="#i-chevron-right"/></svg></button></div>
   </div>
@@ -1169,7 +1169,7 @@ body{background:linear-gradient(rgba(234,234,229,.5),rgba(234,234,229,.5)),var(-
     <button class="spy" type="button" data-say="ja, Jahr, Junge"><span class="sp-in"><span class="sp-f"><span class="tag">шпион</span><b>J</b><small>выглядит как «Дж»</small></span><span class="sp-b"><span class="eqs"><span>J</span> = й</span><span class="p">ja «я:» · Jahr · Junge</span><em>Не «джа». Немцы не джаз.</em></span></span></button>
     <button class="spy" type="button" data-say="Haus, Hund, fahren"><span class="sp-in"><span class="sp-f"><span class="tag">невидимка</span><b>H</b><small>выглядит как «Н»</small></span><span class="sp-b"><span class="eqs"><span>H</span> = х</span><span class="p">В начале лёгкий выдох: Haus, Hund</span><em>После гласной молчит: fahren «фа:рен»</em></span></span></button>
     <button class="spy" type="button" data-say="rot, Bier, Vater"><span class="sp-in"><span class="sp-f"><span class="tag">растворяется</span><b>R</b><small>выглядит как «Р»</small></span><span class="sp-b"><span class="eqs"><span>R</span> = р/а</span><span class="p">Горлом, без раската: rot</span><em>В конце почти «а»: Bier «би:а»</em></span></span></button>
-    <button class="spy" type="button" data-say="Straße, Fuß, heißen"><span class="sp-in"><span class="sp-f"><span class="tag">новенький</span><b>ß</b><small>выглядит как «Б»</small></span><span class="sp-b"><span class="eqs"><span>ß</span> = с</span><span class="p">Straße «штра:сэ» · Fuß · heißen</span><em>Стоит после долгой гласной</em></span></span></button>
+    <button class="spy" type="button" data-say="Straße, Fuß, heißen"><span class="sp-in"><span class="sp-f"><span class="tag">новенький</span><b>ß</b><small>выглядит как «Б»</small></span><span class="sp-b"><span class="eqs"><span>ß</span> = с</span><span class="p">Straße «штра:сэ» · Fuß · heißen</span><em>Стоит после долгой гласной, ei и au</em></span></span></button>
     <button class="spy" type="button" data-say="lila, hell, Liebe"><span class="sp-in"><span class="sp-f"><span class="tag">мягкий</span><b>L</b><small>выглядит как «Л»</small></span><span class="sp-b"><span class="eqs"><span>L</span> = ль</span><span class="p">Между «л» и «ль»: lila · hell</span><em>Никакого твёрдого русского «Л»</em></span></span></button>
   </div>
   <p class="aph rv"><span class="scr">Merke</span>V шипит как «ф». W гудит как «в». <span class="g">Z цокает.</span></p>
@@ -1560,7 +1560,7 @@ function ausInit(){
 
   /* ---------- before / after ---------- */
   var BA = [
-    {w:'Brötchen', bad:'«бротчен»', bx:'По-русски. Буква за буквой. Мимо.', ok:'«брё:тхьен»', why:'ö это «э» губами «о». ch после ö мягкая.'},
+    {w:'Brötchen', bad:'«бротчен»', bx:'По-русски. Буква за буквой. Мимо.', ok:'«брё:тхьен»', why:'ö это «э» губами «о». ch в -chen мягкая.'},
     {w:'Bier', bad:'«биер»', bx:'Читал каждую букву. Как робот.', ok:'«би:а»', why:'ie это долгое «и:». r в конце почти «а».'},
     {w:'Eis', bad:'«эйс»', bx:'Звучит как английский туз.', ok:'«айс»', why:'ei всегда «ай». Мороженое, кстати.'},
     {w:'Stadt', bad:'«стадт»', bx:'Две ошибки в одном слове.', ok:'«штат»', why:'st в начале это «шт». dt в конце глохнет до «т».'},
